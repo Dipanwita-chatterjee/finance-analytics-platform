@@ -1,0 +1,247 @@
+/* =========================
+   ROOT CONTAINER
+========================= */
+
+.demo-dashboard-container {
+  padding: 3rem 6%;
+  background: linear-gradient(135deg, #f5f7fa 0%, #eef2ff 100%);
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Floating Demo Badge */
+
+.demo-badge {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.25);
+  z-index: 10;
+}
+
+/* =========================
+   SUMMARY GRID
+========================= */
+
+.demo-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+/* =========================
+   CARD BASE STYLE
+========================= */
+
+.demo-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  padding: 1.8rem;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+  transition: all 0.25s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.demo-card:hover {
+  transform: translateY(-4px);
+}
+
+.demo-card h4 {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.demo-card h2 {
+  font-size: 26px;
+  font-weight: 600;
+}
+
+/* Highlight Savings Card */
+
+.highlight {
+  border: 2px solid #10b981;
+  box-shadow: 0 10px 25px rgba(16, 185, 129, 0.2);
+}
+
+/* Risk Colors */
+
+.risk-low {
+  border-left: 6px solid #10b981;
+}
+
+.risk-medium {
+  border-left: 6px solid #f59e0b;
+}
+
+.risk-high {
+  border-left: 6px solid #ef4444;
+}
+
+/* =========================
+   ADD TRANSACTION FORM
+========================= */
+
+.form-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 12px;
+  margin-top: 1rem;
+}
+
+.form-row input,
+.form-row select {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.form-row input:focus,
+.form-row select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.form-row button {
+  background: linear-gradient(135deg, #2563eb, #10b981);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.form-row button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(37, 99, 235, 0.25);
+}
+
+/* =========================
+   CHART GRID
+========================= */
+
+.demo-middle-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1.8rem;
+  margin: 2.5rem 0;
+}
+
+.demo-card.large {
+  min-height: 320px;
+}
+
+/* =========================
+   INSIGHT CARD
+========================= */
+
+.insight-card {
+  background: linear-gradient(135deg, #f1f5f9, #e2e8f0);
+  border-left: 6px solid #2563eb;
+}
+
+.insight-card p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* =========================
+   LOCKED OVERLAY
+========================= */
+
+.locked-overlay {
+  margin-top: 2rem;
+  padding: 2rem;
+  border-radius: 18px;
+  background: rgba(0, 0, 0, 0.05);
+  text-align: center;
+  font-weight: 500;
+  backdrop-filter: blur(6px);
+  transition: 0.3s ease;
+}
+
+.locked-overlay:hover {
+  background: rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* Tablets */
+
+@media (max-width: 1024px) {
+
+  .demo-dashboard-container {
+    padding: 2.5rem 5%;
+  }
+
+  .demo-middle-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .form-row button {
+    grid-column: span 2;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 640px) {
+
+  .demo-dashboard-container {
+    padding: 2rem 5%;
+  }
+
+  .demo-summary-grid {
+    gap: 1rem;
+  }
+
+  .demo-card {
+    padding: 1.3rem;
+  }
+
+  .demo-card h2 {
+    font-size: 22px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row button {
+    grid-column: span 1;
+  }
+
+  .demo-badge {
+    top: 10px;
+    right: 10px;
+    font-size: 11px;
+    padding: 5px 10px;
+  }
+}
+
+/* Extra Small Devices */
+
+@media (max-width: 400px) {
+  .demo-card h2 {
+    font-size: 20px;
+  }
+}
